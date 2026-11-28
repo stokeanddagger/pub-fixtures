@@ -1,21 +1,9 @@
 {
   "source": "live-footballontv-premier-league",
   "source_url": "https://www.live-footballontv.com/live-premier-league-football-on-tv.html",
-  "generated_at_utc": "2026-11-28T00:54:57.335103Z",
+  "generated_at_utc": "2026-11-28T14:50:54.066175Z",
   "timezone": "Europe/London",
   "fixtures": [
-    {
-      "id": "2026-11-27-20-00-nottingham-forest-chelsea",
-      "date_label": "Friday 27th November 2026",
-      "date": "2026-11-27",
-      "kickoff_time": "20:00",
-      "home": "Nottingham Forest",
-      "away": "Chelsea",
-      "competition": "Premier League",
-      "tv_channels": [
-        "Sky Sports Main Event"
-      ]
-    },
     {
       "id": "2026-11-28-17-30-ipswich-town-aston-villa",
       "date_label": "Saturday 28th November 2026",
