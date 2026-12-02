@@ -1,21 +1,9 @@
 {
   "source": "live-footballontv-premier-league",
   "source_url": "https://www.live-footballontv.com/live-premier-league-football-on-tv.html",
-  "generated_at_utc": "2026-12-01T08:20:37.632708Z",
+  "generated_at_utc": "2026-12-02T09:53:15.621780Z",
   "timezone": "Europe/London",
   "fixtures": [
-    {
-      "id": "2026-12-01-20-00-coventry-city-ipswich-town",
-      "date_label": "Tuesday 1st December 2026",
-      "date": "2026-12-01",
-      "kickoff_time": "20:00",
-      "home": "Coventry City",
-      "away": "Ipswich Town",
-      "competition": "Premier League",
-      "tv_channels": [
-        "Sky Sports Main Event"
-      ]
-    },
     {
       "id": "2026-12-02-19-30-chelsea-crystal-palace",
       "date_label": "Wednesday 2nd December 2026",
@@ -217,7 +205,7 @@
       "away": "AFC Bournemouth",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports TBC"
+        "Sky Sports Main Event"
       ]
     },
     {
@@ -229,7 +217,7 @@
       "away": "Everton",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports TBC"
+        "Sky Sports Premier League"
       ]
     },
     {
@@ -241,7 +229,7 @@
       "away": "Nottingham Forest",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports TBC"
+        "Sky Sports Ultra HDR"
       ]
     },
     {
