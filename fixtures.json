@@ -1,7 +1,7 @@
 {
   "source": "live-footballontv-premier-league",
   "source_url": "https://www.live-footballontv.com/live-premier-league-football-on-tv.html",
-  "generated_at_utc": "2026-12-04T09:26:05.518391Z",
+  "generated_at_utc": "2026-12-04T20:09:38.989977Z",
   "timezone": "Europe/London",
   "fixtures": [
     {
@@ -193,7 +193,19 @@
       "away": "Ipswich Town",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports+"
+        "Sky Sports Main Event"
+      ]
+    },
+    {
+      "id": "2026-12-20-14-00-nottingham-forest-everton",
+      "date_label": "Sunday 20th December 2026",
+      "date": "2026-12-20",
+      "kickoff_time": "14:00",
+      "home": "Nottingham Forest",
+      "away": "Everton",
+      "competition": "Premier League",
+      "tv_channels": [
+        "Sky Sports Premier League"
       ]
     },
     {
@@ -697,7 +709,7 @@
       "away": "Tottenham Hotspur",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports TBC"
+        "Sky Sports Premier League"
       ]
     },
     {
@@ -709,7 +721,7 @@
       "away": "Brentford",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports TBC"
+        "Sky Sports Main Event"
       ]
     },
     {
@@ -721,7 +733,7 @@
       "away": "AFC Bournemouth",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports TBC"
+        "Sky Sports+"
       ]
     },
     {
