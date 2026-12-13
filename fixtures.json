@@ -1,21 +1,9 @@
 {
   "source": "live-footballontv-premier-league",
   "source_url": "https://www.live-footballontv.com/live-premier-league-football-on-tv.html",
-  "generated_at_utc": "2026-12-12T09:00:42.183666Z",
+  "generated_at_utc": "2026-12-13T03:39:06.304942Z",
   "timezone": "Europe/London",
   "fixtures": [
-    {
-      "id": "2026-12-12-17-30-manchester-city-chelsea",
-      "date_label": "Saturday 12th December 2026",
-      "date": "2026-12-12",
-      "kickoff_time": "17:30",
-      "home": "Manchester City",
-      "away": "Chelsea",
-      "competition": "Premier League",
-      "tv_channels": [
-        "Sky Sports Main Event"
-      ]
-    },
     {
       "id": "2026-12-13-14-00-arsenal-afc-bournemouth",
       "date_label": "Sunday 13th December 2026",
