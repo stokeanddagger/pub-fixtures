@@ -1,21 +1,9 @@
 {
   "source": "live-footballontv-premier-league",
   "source_url": "https://www.live-footballontv.com/live-premier-league-football-on-tv.html",
-  "generated_at_utc": "2026-12-14T11:50:58.294889Z",
+  "generated_at_utc": "2026-12-15T09:15:19.274634Z",
   "timezone": "Europe/London",
   "fixtures": [
-    {
-      "id": "2026-12-14-20-00-hull-city-tottenham-hotspur",
-      "date_label": "Monday 14th December 2026",
-      "date": "2026-12-14",
-      "kickoff_time": "20:00",
-      "home": "Hull City",
-      "away": "Tottenham Hotspur",
-      "competition": "Premier League",
-      "tv_channels": [
-        "Sky Sports Main Event"
-      ]
-    },
     {
       "id": "2026-12-19-12-30-brentford-newcastle-united",
       "date_label": "Saturday 19th December 2026",
