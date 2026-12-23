@@ -1,7 +1,7 @@
 {
   "source": "live-footballontv-premier-league",
   "source_url": "https://www.live-footballontv.com/live-premier-league-football-on-tv.html",
-  "generated_at_utc": "2026-12-23T12:56:23.211323Z",
+  "generated_at_utc": "2026-12-23T22:27:40.722578Z",
   "timezone": "Europe/London",
   "fixtures": [
     {
@@ -145,7 +145,7 @@
       "away": "Arsenal",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports Main Event"
+        "Sky Sports Football"
       ]
     },
     {
@@ -157,7 +157,7 @@
       "away": "Sunderland",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports Premier League"
+        "Sky Sports Main Event"
       ]
     },
     {
@@ -169,7 +169,7 @@
       "away": "Nottingham Forest",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports Cricket"
+        "Sky Sports+"
       ]
     },
     {
@@ -181,7 +181,7 @@
       "away": "Liverpool",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports Football"
+        "Sky Sports Premier League"
       ]
     },
     {
@@ -193,7 +193,7 @@
       "away": "Chelsea",
       "competition": "Premier League",
       "tv_channels": [
-        "Sky Sports+"
+        "Sky Sports Cricket"
       ]
     },
     {
