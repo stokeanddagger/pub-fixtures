@@ -1,45 +1,9 @@
 {
   "source": "live-footballontv-premier-league",
   "source_url": "https://www.live-footballontv.com/live-premier-league-football-on-tv.html",
-  "generated_at_utc": "2026-12-27T21:45:04.252608Z",
+  "generated_at_utc": "2026-12-28T04:07:50.028055Z",
   "timezone": "Europe/London",
   "fixtures": [
-    {
-      "id": "2026-12-27-14-00-coventry-city-chelsea",
-      "date_label": "Sunday 27th December 2026",
-      "date": "2026-12-27",
-      "kickoff_time": "14:00",
-      "home": "Coventry City",
-      "away": "Chelsea",
-      "competition": "Premier League",
-      "tv_channels": [
-        "Sky Sports Main Event"
-      ]
-    },
-    {
-      "id": "2026-12-27-16-30-manchester-united-nottingham-forest",
-      "date_label": "Sunday 27th December 2026",
-      "date": "2026-12-27",
-      "kickoff_time": "16:30",
-      "home": "Manchester United",
-      "away": "Nottingham Forest",
-      "competition": "Premier League",
-      "tv_channels": [
-        "Sky Sports Main Event"
-      ]
-    },
-    {
-      "id": "2026-12-27-19-00-crystal-palace-arsenal",
-      "date_label": "Sunday 27th December 2026",
-      "date": "2026-12-27",
-      "kickoff_time": "19:00",
-      "home": "Crystal Palace",
-      "away": "Arsenal",
-      "competition": "Premier League",
-      "tv_channels": [
-        "Sky Sports Main Event"
-      ]
-    },
     {
       "id": "2026-12-29-19-30-hull-city-leeds-united",
       "date_label": "Tuesday 29th December 2026",
