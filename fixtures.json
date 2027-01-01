@@ -1,21 +1,9 @@
 {
   "source": "live-footballontv-premier-league",
   "source_url": "https://www.live-footballontv.com/live-premier-league-football-on-tv.html",
-  "generated_at_utc": "2027-01-01T14:17:23.398038Z",
+  "generated_at_utc": "2027-01-01T23:04:17.732975Z",
   "timezone": "Europe/London",
   "fixtures": [
-    {
-      "id": "2027-01-01-20-00-leeds-united-everton",
-      "date_label": "Friday 1st January 2027",
-      "date": "2027-01-01",
-      "kickoff_time": "20:00",
-      "home": "Leeds United",
-      "away": "Everton",
-      "competition": "Premier League",
-      "tv_channels": [
-        "Sky Sports Main Event"
-      ]
-    },
     {
       "id": "2027-01-02-12-30-brighton-hove-albion-manchester-united",
       "date_label": "Saturday 2nd January 2027",
